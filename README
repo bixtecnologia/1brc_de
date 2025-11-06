@@ -1,0 +1,90 @@
+1. Objetivo do Desafio
+
+O 1BRC Python Edition é um exercício interno de performance e engenharia de dados cujo objetivo é:
+
+Processar um arquivo massivo de leituras de temperatura com máxima eficiência, extraindo para cada cidade:
+temperatura mínima, máxima e média.
+
+🎯 Habilidades desenvolvidas
+
+- Leitura e escrita de grandes arquivos (I/O eficiente)
+- Uso otimizado de memória
+- Processamento em blocos e streaming
+- Multiprocessamento e paralelismo
+- Profiling e otimização de performance
+- Comparação de abordagens: Python puro, Polars, PyArrow, Spark, etc.
+
+-----------------------------------------------------
+🔹 Etapa 1 – Baseline
+
+Ler o arquivo sequencialmente.
+
+Calcular min, max, média para cada cidade.
+
+Usar Python puro (open(), dict).
+
+Medir tempo total de execução e uso de memória.
+
+📘 Objetivo: criar um baseline funcional, mesmo que lento.
+
+-----------------------------------------------------
+🔹 Etapa 2 – Otimização de I/O
+
+Ler o arquivo em blocos (chunks) usando read() e buffer manual.
+
+Evitar uso excessivo de strings (usar bytes).
+
+Testar leitura com mmap para evitar syscalls.
+
+📘 Objetivo: melhorar performance de leitura e parsing.
+
+-----------------------------------------------------
+🔹 Etapa 3 – Paralelismo
+
+Dividir o arquivo em partições e processar com multiprocessing.Pool.
+
+Fazer reduce (merge) dos resultados parciais.
+
+📘 Objetivo: explorar múltiplos núcleos e consolidar resultados corretamente.
+
+-----------------------------------------------------
+🔹 Etapa 4 – Aceleração com bibliotecas
+
+Experimentar abordagens alternativas:
+
+Polars (baseada em Rust, super rápida)
+
+PyArrow
+
+Numba (compilar funções críticas)
+
+DuckDB (SQL embutido)
+
+📘 Objetivo: comparar paradigmas (imperativo vs declarativo).
+
+-----------------------------------------------------
+
+🔹 Etapa 5 – Benchmark final e comparação
+
+Cada participante deve apresentar:
+
+Código final (com explicação)
+
+Tempo de execução
+
+Pico de uso de memória
+
+Insights sobre o que mais impactou performance
+
+-----------------------------------------------------
+🧑‍💻 6. Extensões (para engenheiros avançados)
+
+Depois da versão base, você pode adicionar desafios extras:
+
+Streaming: simular ingestão contínua (com Kafka ou leitura incremental).
+
+Distribuído: rodar o mesmo job em Spark (Databricks) e comparar.
+
+Persistência: escrever resultado em Parquet ou Delta e medir impacto.
+
+Observabilidade: coletar métricas e logs de performance via Prometheus.

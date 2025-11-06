@@ -1,0 +1,58 @@
+[
+    {
+        "engineer": "Jonathan",
+        "version": "baseline",
+        "dataset": "measurements_10M.txt",
+        "execution_time_sec": 343.13,
+        "peak_memory_mb": 14.25,
+        "timestamp": "2025-10-20 14:55:03"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "otimizadav1",
+        "dataset": "measurements_10M.txt",
+        "execution_time_sec": 511.48,
+        "peak_memory_mb": 14.0,
+        "timestamp": "2025-10-20 15:04:48"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "baseline",
+        "dataset": "measurements_10M.txt",
+        "execution_time_sec": 9.33,
+        "peak_memory_mb": 14.38,
+        "timestamp": "2025-10-20 16:29:22"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "otimizadav1",
+        "dataset": "measurements_10M.txt",
+        "execution_time_sec": 13.77,
+        "peak_memory_mb": 71.88,
+        "timestamp": "2025-10-20 16:37:53"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "baseline100M",
+        "dataset": "measurements_100M.txt",
+        "execution_time_sec": 101.55,
+        "peak_memory_mb": 14.25,
+        "timestamp": "2025-10-20 16:51:56"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "numpy_10M",
+        "dataset": "measurements_100M.txt",
+        "execution_time_sec": 12.43,
+        "peak_memory_mb": 51.48,
+        "timestamp": "2025-11-03 13:44:07"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "numpy_100M",
+        "dataset": "measurements_100M.txt",
+        "execution_time_sec": 259.09,
+        "peak_memory_mb": 50.79,
+        "timestamp": "2025-11-03 13:54:51"
+    }
+]

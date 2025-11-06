@@ -1,0 +1,18 @@
+[
+    {
+        "engineer": "Jonathan",
+        "version": "polars_100M",
+        "dataset": "measurements_100M.txt",
+        "execution_time_sec": 45.98,
+        "peak_memory_mb": 2380.4,
+        "timestamp": "2025-11-03 14:11:29"
+    },
+    {
+        "engineer": "Jonathan",
+        "version": "Polars_v1_100M",
+        "dataset": "measurements_100M.txt",
+        "execution_time_sec": 33.49,
+        "peak_memory_mb": 2385.92,
+        "timestamp": "2025-11-03 16:52:25"
+    }
+]
